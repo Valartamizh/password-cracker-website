@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional password security testing laboratory. Analyze password strength, simulate ethical cracking techniques, and learn cybersecurity best practices.">
+  <meta name="keywords" content="password security, ethical hacking, cybersecurity, password strength, penetration testing">
+  <title>CrackLite Pro 🔐 Advanced Password Security Laboratory</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="#">
+        <span class="brand-icon"></span>
+        CrackLite Pro
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" href="#features">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#security">Security</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <button class="btn btn-outline-primary ms-3 theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+              <span class="theme-icon">🌙</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-xl-6">
+          <div class="hero-content text-center">
+            <h1 class="display-4">
+              Advanced Password Security Laboratory
+            </h1>
+            <p class="lead mb-4">
+              Professional-grade password analysis and ethical cracking simulation.
+              Test your passwords against real-world attack vectors and learn to create unbreakable security.
+            </p>
+            <div class="hero-buttons">
+              <a href="#tools" class="btn btn-primary btn-lg me-3">
+                <span class="btn-icon">🚀</span>
+                Start Analysis
+              </a>
+              <a href="#features" class="btn btn-outline-primary btn-lg">
+                <span class="btn-icon">📚</span>
+                Learn More
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-5">
+    <div class="container">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 class="display-5 mb-4">Professional Security Analysis</h2>
+          <p class="lead">
+            Comprehensive password testing using industry-standard techniques and methodologies
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="glass-card text-center h-100">
+            <div class="feature-icon mb-3">🧠</div>
+            <h4>Strength Analysis</h4>
+            <p class="text-muted">
+              Advanced algorithm that evaluates password complexity using multiple security metrics including length, character diversity, and common patterns.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="glass-card text-center h-100">
+            <div class="feature-icon mb-3">💥</div>
+            <h4>Ethical Cracking</h4>
+            <p class="text-muted">
+              Simulate real-world attacks using dictionary attacks and brute force methods to understand password vulnerability.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="glass-card text-center h-100">
+            <div class="feature-icon mb-3">📊</div>
+            <h4>Performance Metrics</h4>
+            <p class="text-muted">
+              Real-time visualization of cracking speeds and attack effectiveness with detailed performance analytics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security Education Section -->
+  <section id="security" class="py-5" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 class="display-5 mb-4">Password Security Best Practices</h2>
+          <p class="lead">
+            Learn from security experts and implement industry-standard password protection
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="glass-card">
+            <h5>✅ Strong Password Guidelines</h5>
+            <ul class="security-list">
+              <li>Minimum 12 characters (16+ recommended)</li>
+              <li>Mix of uppercase and lowercase letters</li>
+              <li>Include numbers and special characters</li>
+              <li>Avoid dictionary words and personal info</li>
+              <li>Use unique passwords for each account</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="glass-card">
+            <h5>🛡️ Advanced Protection</h5>
+            <ul class="security-list">
+              <li>Enable two-factor authentication (2FA)</li>
+              <li>Use password managers</li>
+              <li>Regular security audits</li>
+              <li>Monitor for data breaches</li>
+              <li>Stay updated on security threats</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section id="tools" class="py-5">
+    <div class="container">
+      <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+          <h2 class="display-5 mb-4">Security Testing Tools</h2>
+          <p class="lead">
+            Test your passwords with professional-grade security analysis tools
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Strength Checker -->
+        <div class="col-lg-6">
+          <div class="glass-card">
+            <div class="tool-header d-flex align-items-center mb-4">
+              <div class="tool-icon me-3">🧠</div>
+              <div>
+                <h4 class="mb-1">Password Strength Analyzer</h4>
+                <small class="text-muted">Advanced complexity evaluation</small>
+              </div>
+            </div>
+
+            <form action="/check_strength" method="post" class="tool-form">
+              <div class="mb-3">
+                <input
+                  type="password"
+                  name="password"
+                  class="form-control form-control-lg"
+                  placeholder="Enter password to analyze..."
+                  required
+                >
+              </div>
+              <button type="submit" class="btn btn-primary w-100 btn-lg">
+                <span class="btn-icon">🔍</span>
+                Analyze Strength
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Password Cracker -->
+        <div class="col-lg-6">
+          <div class="glass-card">
+            <div class="tool-header d-flex align-items-center mb-4">
+              <div class="tool-icon me-3">💥</div>
+              <div>
+                <h4 class="mb-1">Ethical Cracking Simulator</h4>
+                <small class="text-muted">Test against attack vectors</small>
+              </div>
+            </div>
+
+            <form action="/crack_password" method="post" class="tool-form">
+              <div class="mb-3">
+                <input
+                  type="password"
+                  name="password"
+                  class="form-control form-control-lg"
+                  placeholder="Enter password to test..."
+                  required
+                >
+              </div>
+              <button type="submit" class="btn btn-danger w-100 btn-lg">
+                <span class="btn-icon">⚡</span>
+                Simulate Attack
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chart Section -->
+      <div class="row mt-5">
+        <div class="col-12">
+          <div class="glass-card">
+            <div class="chart-header text-center mb-4">
+              <h5 class="mb-2">📊 Attack Performance Analytics</h5>
+              <p class="text-muted">Real-time visualization of cracking speeds and method effectiveness</p>
+            </div>
+            <canvas id="speedChart" height="120"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h2 class="display-5 mb-4">About CrackLite Pro</h2>
+          <p class="lead mb-4">
+            CrackLite Pro is an educational cybersecurity platform designed to help users understand
+            password security through hands-on experience with ethical hacking techniques.
+          </p>
+
+          <div class="row g-4 mt-5">
+            <div class="col-md-4">
+              <div class="glass-card text-center">
+                <h5>Educational Purpose</h5>
+                <p class="text-muted small">
+                  Learn cybersecurity concepts through practical examples and real-world scenarios.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="glass-card text-center">
+                <h5>Ethical Hacking</h5>
+                <p class="text-muted small">
+                  All tools and techniques are designed for educational purposes only.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="glass-card text-center">
+                <h5>Security Awareness</h5>
+                <p class="text-muted small">
+                  Promote better security practices and password hygiene among users.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <div class="footer-brand">
+            <h5 class="mb-2">🔐 CrackLite Pro</h5>
+            <p class="text-muted small mb-0">
+              Advanced Password Security Laboratory
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 text-md-end">
+          <div class="footer-info">
+            <p class="text-muted small mb-2">
+              © 2025 CrackLite Pro. All rights reserved.
+            </p>
+            <p class="text-muted small mb-0">
+              For educational purposes only • <a href="#" class="text-accent">Privacy Policy</a> • <a href="#" class="text-accent">Terms of Service</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="/static/charts.js"></script>
+
+  <!-- Theme Toggle Script -->
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('light-theme');
+      const themeIcon = document.querySelector('.theme-icon');
+      themeIcon.textContent = document.body.classList.contains('light-theme') ? '☀️' : '🌙';
+
+      // Save theme preference
+      localStorage.setItem('theme', document.body.classList.contains('light-theme') ? 'light' : 'dark');
+    }
+
+    // Load saved theme
+    if (localStorage.getItem('theme') === 'light') {
+      document.body.classList.add('light-theme');
+      document.querySelector('.theme-icon').textContent = '☀️';
+    }
+  </script>
+</body>
+</html>
