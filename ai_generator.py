@@ -28,7 +28,7 @@ class AIPasswordGenerator:
             'g': ['9']
         }
 
-    def analyze_input(self, password: str) -> Dict[str, any]:
+    def analyze_input(self, password: str) -> Dict[str, any]:  # type: ignore
         """Analyze the input password to extract themes and patterns"""
         analysis = {
             'length': len(password),
@@ -198,6 +198,11 @@ class AIPasswordGenerator:
         return "; ".join(explanations)
 
 # Global instance
+_ai_generator = AIPasswordGenerator()
+
+def generate_ai_suggestions(password: str, num_suggestions: int = 3) -> List[Dict[str, str]]:
+    """Generate AI password suggestions using the global instance"""
+    return _ai_generator.generate_suggestions(password, num_suggestions)
 ai_generator = AIPasswordGenerator()
 
 def generate_ai_suggestions(original_password: str, num_suggestions: int = 3) -> List[Dict[str, str]]:
